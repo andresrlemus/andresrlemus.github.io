@@ -224,3 +224,11 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .vma{margin:0}.vma video{display:block;width:100%;height:auto;background:#111}
 .vma.poi{width:min(100%,calc(var(--vh)*.64*var(--r)))}.reel img[src*="renfort-r9"]{object-fit:contain;object-position:50% 100%;background:#f9c138}.reel img[src*="lupe-r9"]{object-fit:contain;background:#6b1fd4}.reel img[src*="escole-25"]{object-fit:contain;background:linear-gradient(#f2f3f0 50%,#000 50%)}
 .vn2{padding-top:12px}.mus{display:block;margin-top:4px;font-weight:400;opacity:.75;max-width:46em}.nt{font-weight:400;opacity:.75;max-width:40em}.sec.cre{display:flex;justify-content:center;padding-block:clamp(48px,7vw,96px)}.mus a{text-decoration:underline;text-underline-offset:3px}
+
+/* proyectos en movimiento, vistos desde adentro de un cilindro, desde el Tunnel Fold Slider que mandó LEMUS */
+.tun{background:#f1f1f1;color:#0a0a0a;overflow:hidden;padding:clamp(70px,8vw,150px) 0 clamp(56px,6vw,110px);--fg:#0a0a0a}
+.tunp{position:relative;height:var(--alto,440px);touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}.tunp.lleva{cursor:grabbing}
+.tunp a{position:absolute;outline:1px solid transparent;left:50%;top:50%;display:block;overflow:hidden;background:#ddd;visibility:hidden;will-change:transform;backface-visibility:hidden}
+.tunp img{display:block;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.tunp a:focus-visible{outline:10px solid #0a0a0a;outline-offset:-10px}
+.tunn{margin:clamp(26px,3vw,52px) 0 0;text-align:center;font-weight:900;font-size:var(--t3);line-height:1.1;letter-spacing:-.02em}
