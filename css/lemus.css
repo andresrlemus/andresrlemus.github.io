@@ -232,3 +232,4 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .tunp img{display:block;width:100%;height:100%;object-fit:cover;pointer-events:none}
 .tunp a:focus-visible{outline:10px solid #0a0a0a;outline-offset:-10px}
 .tunn{margin:clamp(26px,3vw,52px) 0 0;text-align:center;font-weight:900;font-size:var(--t3);line-height:1.1;letter-spacing:-.02em}
+#quien-soy .soy{margin-bottom:clamp(48px,4.6vw,88px)}
