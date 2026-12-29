@@ -1,0 +1,5 @@
+# Buscadores y chats de IA pueden leer todo el sitio
+User-agent: *
+Allow: /
+
+Sitemap: https://lemusdesign.com/sitemap.xml
